@@ -41,7 +41,7 @@ cp -r juspay-express-checkout ~/.codex/skills/
 ### Via Plugin Marketplace (if published)
 
 ```
-/plugin marketplace add <your-github-username>/juspay-express-checkout
+/plugin marketplace add voraparth91/juspay-express-checkout
 ```
 
 ## Usage
