@@ -1,0 +1,31 @@
+{
+  "name": "juspay-express-checkout",
+  "version": "1.0.0",
+  "description": "Integrate Juspay Express Checkout (EC API) payment gateway — covers customer creation, order management, card/UPI/netbanking/wallet payments, webhooks, refunds, and HMAC verification for Indian payment processing.",
+  "author": "community",
+  "license": "MIT",
+  "tags": [
+    "payments",
+    "juspay",
+    "express-checkout",
+    "india",
+    "upi",
+    "payment-gateway",
+    "fintech",
+    "ec-api",
+    "checkout",
+    "webhooks",
+    "refunds"
+  ],
+  "skills": [
+    {
+      "name": "juspay-express-checkout",
+      "path": "SKILL.md",
+      "description": "Full Juspay Express Checkout EC API integration skill with Node.js and Python examples"
+    }
+  ],
+  "compatibility": {
+    "claude-code": ">=1.0.0",
+    "codex-cli": ">=0.1.0"
+  }
+}
